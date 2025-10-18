@@ -1,0 +1,7 @@
+index.html
+shop.html
+product.html
+cart.html
+contact.html
+style.css
+script.js
